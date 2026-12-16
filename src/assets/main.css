@@ -1,0 +1,102 @@
+:root {
+  font: 400 15px Helvetica; color: #26352b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: #f5f7f3; }
+button, input, select, textarea { font: inherit; }
+input, select, textarea { padding: 10px; border: 1px solid #dfe7dd; border-radius: 5px; background: #fff; color: #26352b; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+h2 { margin: 0; }
+h2, h3 { color: #315438; }
+
+.app_layout { min-height: 100vh; display: flex; flex-direction: column; }
+.app_header { min-height: 75px; padding: 20px 35px; display: flex; align-items: center; flex-wrap: wrap; gap: 30px; background: #fff; border-bottom: 1px solid #dfe7dd; }
+.header_brand { font-size: 25px; font-weight: 700; color: #315438; }
+.header_nav_link { padding: 10px; border-radius: 5px; color: #526357; }
+.header_nav_link:hover, .header_nav_link.is_active { background: #e8f0e6; color: #315438; }
+.header_date { margin-left: auto; font-size: 13px; color: #526357; white-space: nowrap; }
+.page_container { width: 100%; max-width: 1400px; margin: 0 auto; padding: 30px 35px; flex: 1; }
+
+.button { display: inline-flex; align-items: center; justify-content: center; padding: 10px 15px; border: 0; border-radius: 5px; font-size: 14px; }
+.button_primary { background: #426b4b; color: #fff; }
+.button_secondary { background: #e8f0e6; color: #315438; }
+.button_danger { background: #f8e9e5; color: #a64e3e; }
+
+.plant_grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.plant_card { overflow: hidden; background: #fff; border: 1px solid #dfe7dd; border-radius: 10px; }
+
+.plant_card_photo { height: 150px; background: #e8eee5; }
+.plant_card_photo img { width: 100%; height: 100%; object-fit: cover; }
+
+.plant_card_body { padding: 15px; }
+.plant_card_title { margin: 0 0 10px; font-size: 15px; }
+.plant_care_details { display: grid; gap: 10px; margin: 15px 0; font-size: 15px; line-height: 1.5; color: #718074; }
+.text_link { color: #426b4b; font-size: 15px; }
+.plant_card .text_link { display: block; padding-top: 10px; border-top: 1px solid #dfe7dd; }
+
+.empty_state { padding: 35px 20px; text-align: center; background: #fff; border: 1px dashed #dfe7dd; border-radius: 10px; }
+.empty_state h3 { margin-top: 0; }
+
+.dashboard_welcome { padding: 25px; margin-bottom: 20px; background: #e8f0e6; border-radius: 10px; }
+.dashboard_welcome h2 { margin-bottom: 10px; font-size: 25px; }
+.dashboard_welcome p { margin: 0 0 15px; color: #526357; }
+
+.dashboard_section_header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 15px; }
+.dashboard_section h2 { font-size: 20px; }
+
+.plants_toolbar { display: flex; align-items: center; justify-content: space-between; }
+
+.plants_count { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 20px; font-size: 15px; line-height: 1.5; color: #718074; }
+
+.plant_form_overlay { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 15px; background: #18251dcc; }
+.plant_form_dialog { width: min(520px, 100%); max-height: 90vh; overflow-y: auto; padding: 22px; background: #fff; border-radius: 10px; }
+.plant_form_header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 15px; }
+.plant_form_header h2 { font-size: 20px; }
+
+.plant_form_close { border: 0; background: none; font-size: 25px; }
+.plant_form_dialog label { display: grid; gap: 5px; margin: 10px 0; font-size: 15px; }
+.plant_form_grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.plant_form_actions { display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin: 20px 0 0; }
+
+.page_intro { margin: 0 0 18px; font-size: 15px; line-height: 1.5; color: #718074; }
+.calendar_panel { padding: 20px; }
+
+.calendar_header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 15px; }
+.calendar_header h2 { font-size: 20px; }
+.calendar_header button { padding: 5px 10px; border: 1px solid #dfe7dd; border-radius: 5px; background: #fff; color: #26352b; }
+
+.task_list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.task_list li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 10px; background: #e8f0e6; border-radius: 5px; font-size: 15px; }
+.task_list strong { flex: 0 0 110px; color: #315438; }
+.task_type { flex: 0 0 85px; }
+.task_plant { flex: 1; min-width: 100px; }
+.task_list button { flex-shrink: 0; margin-left: auto; padding: 6px 10px; font-size: 13px; }
+
+.plant_detail_page { display: grid; gap: 20px; }
+.detail_back_link { color: #426b4b; }
+.plant_detail_card { display: grid; grid-template-columns: minmax(220px, .9fr) 1.1fr; gap: 20px; padding: 20px; background: #fff; border: 1px solid #dfe7dd; border-radius: 5px; }
+.plant_detail_card > img { width: 100%; height: 280px; object-fit: cover; border-radius: 5px; }
+
+.plant_detail_info h2 { margin: 8px 0; font-size: 25px; }
+.plant_detail_info p { line-height: 1.5; color: #718074; }
+
+.plant_detail_actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+
+.plant_detail_facts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 15px; padding-top: 15px; border-top: 1px solid #dfe7dd; }
+.plant_detail_facts small, .plant_detail_facts strong { display: block; margin-top: 5px; }
+.plant_detail_facts small { color: #718074; }
+
+@media (max-width: 900px) {
+  .app_header { padding: 15px 20px; gap: 15px; }
+  .page_container { padding: 20px; }
+}
+@media (max-width: 650px) {
+  .plant_grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .plant_detail_card { grid-template-columns: 1fr; }
+  .calendar_panel { padding: 10px; }
+}
+@media (max-width: 430px) {
+  .plant_grid, .plant_form_grid { grid-template-columns: 1fr; }
+  .plants_toolbar { align-items: flex-start; flex-direction: column; }
+}
